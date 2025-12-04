@@ -72,7 +72,7 @@ Local: {endereco_obra}
 Topografia: {topografia}
 """
         # Seu número aqui (DDD + Número) - APENAS NÚMEROS
-        meu_numero = "5521SEUNUMEROAQUI" 
+        meu_numero = "5521968877181" 
         
         # Cria o link do WhatsApp
         url_wpp = f"https://wa.me/{meu_numero}?text={quote(mensagem)}"
@@ -81,4 +81,5 @@ Topografia: {topografia}
         st.markdown("Clique no botão abaixo para enviar os dados diretamente para o meu WhatsApp:")
         
         # Botão final que abre o WhatsApp
+
         st.link_button("📲 Enviar Cadastro pelo WhatsApp", url_wpp)
